@@ -1,0 +1,6 @@
+{
+  "id": 1,
+  "title": "Spring Boot",
+  "author": "Rod Johnson",
+  "price": 450
+}
